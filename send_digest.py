@@ -129,8 +129,8 @@ with app.app_context():
                     '<th style="width: 47%"><span class="small-screen">Title</span></th>\n' +
                     '<th style="width: 32%;"><span class="small-screen">Institution</span></th>\n' +
                     '<th style="width: 21%;"><span class="small-screen">Location</span></th>\n' +
-                    '<th style="width: 7em;"><span class="small-screen">Deadline</span></th>\n' +
-                    '<th style="width: 7em;"><span class="small-screen">Posted</span></th>\n' +
+                    '<th style="width: 9em;"><span class="small-screen">Deadline</span></th>\n' +
+                    '<th style="width: 9em;"><span class="small-screen">Posted</span></th>\n' +
                     '</tr>\n' +
                     '</thead>\n' +
                     '<tbody>\n'
